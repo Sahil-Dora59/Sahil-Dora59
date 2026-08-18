@@ -54,25 +54,31 @@ Currently focused on building real-world applications, improving software archit
 
 ---
 
-📌 Featured Projects
+## 📌 Featured Projects
 
-Enterprise College ERP
+### 🏢 [Enterprise College ERP](https://github.com/Sahil-Dora59/enterprise-college-erp)
+Enterprise-oriented college management platform covering academic operations, administration, admissions, placements, parent services and AI-assisted workflows.
 
-Enterprise-oriented college management system built with modern full-stack technologies and AI integration.
+**Stack:** React • TypeScript • Express • PostgreSQL • Drizzle ORM  
+**Focus:** Full-Stack Development • AI Integration • RBAC • System Architecture
 
-Tech: React • TypeScript • Express • PostgreSQL • Drizzle ORM
+---
 
-Brain Quest Kids
+### 🧠 [Brain Quest Kids](https://github.com/Sahil-Dora59/brain-quest-kids)
+Interactive educational game designed to make learning more engaging through gameplay and interactive experiences.
 
-Interactive educational game application focused on making learning engaging for children.
+**Stack:** Web Technologies • Game Logic • Interactive UI  
+**Focus:** Product Development • Educational Technology • User Experience
 
-Tech: Web Technologies • Game Logic • Interactive UI
+> 🚧 Active Development
 
-Swati Bangles
+---
 
-Business website developed for a retail jewellery and cosmetics business.
+### 💎 [Swati Bangles](https://github.com/Sahil-Dora59/swati-bangles)
+Business website developed for a real retail jewellery and cosmetics business.
 
-Tech: HTML • CSS • JavaScript
+**Stack:** HTML • CSS • JavaScript  
+**Focus:** Business Web Development • Responsive UI • Real-World Client Project
 
 ---
 
