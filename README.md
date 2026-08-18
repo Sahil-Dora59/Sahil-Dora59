@@ -21,34 +21,6 @@ Currently focused on building real-world applications, improving software archit
 
 ---
 
-🛠️ Tech Stack
-
-Languages
-
-"TypeScript" "JavaScript" "Python" "HTML" "CSS"
-
-Frontend
-
-"React" "Next.js"
-
-Backend
-
-"Node.js" "Express" "Flask" "REST APIs"
-
-Database
-
-"PostgreSQL" "SQLite"
-
-Tools & Platforms
-
-"Git" "GitHub" "GitHub Actions" "VS Code"
-
-AI
-
-"LLM Applications" "RAG" "AI Assistants" "Prompt Engineering"
-
----
-
 📌 Featured Projects
 
 Enterprise College ERP
