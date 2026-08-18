@@ -1,24 +1,23 @@
-A Sahil Dora
+# A Sahil Dora
 
-Software Developer | AI & Full-Stack Systems
+**Software Developer | AI & Full-Stack Systems**
 
 I build practical software systems with a focus on full-stack development, AI-powered applications, backend architecture, and scalable web technologies.
 
-Currently focused on building real-world applications, improving software architecture, and turning ideas into production-oriented products.
-
+Currently focused on building real-world applications, improving software architecture, and shipping reliable software.
 ---
 
-🚀 What I'm Building
+## 🚀 What I'm Building
 
-- 🏢 Enterprise College ERP
-  An enterprise-oriented college management platform with AI capabilities.
+- 🏢 **Enterprise College ERP**  
+  Enterprise-oriented college management platform with AI-assisted workflows.
 
-- 🧠 Brain Quest Kids
-  An interactive educational application designed around learning through gameplay.
+- 🧠 **Brain Quest Kids**  
+  Interactive educational application focused on learning through gameplay.
 
-- 🤖 AI-Powered Applications
-  Exploring intelligent assistants, RAG systems, automation, and AI-integrated software.
-
+- 🤖 **AI Applications**  
+  Exploring AI assistants, RAG systems, automation, and LLM-powered software.
+  
 ---
 
 ## 🛠️ Tech Stack
@@ -106,10 +105,8 @@ Business website developed for a real retail jewellery and cosmetics business.
 
 ---
 
-🤝 Connect
+## 🤝 Connect
 
-"GitHub" (https://github.com/Sahil-Dora59)
+[GitHub](https://github.com/Sahil-Dora59)
 
 ---
-
-«Building software, learning continuously, and shipping real projects.»
