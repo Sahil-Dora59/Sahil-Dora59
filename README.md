@@ -12,9 +12,6 @@ Currently focused on building real-world applications, improving software archit
 - 🏢 **Enterprise College ERP**  
   Enterprise-oriented college management platform with AI-assisted workflows.
 
-- 🧠 **Brain Quest Kids**  
-  Interactive educational application focused on learning through gameplay.
-
 - 🤖 **AI Applications**  
   Exploring AI assistants, RAG systems, automation, and LLM-powered software.
   
@@ -60,16 +57,6 @@ Enterprise-oriented college management platform covering academic operations, ad
 
 **Stack:** React • TypeScript • Express • PostgreSQL • Drizzle ORM  
 **Focus:** Full-Stack Development • AI Integration • RBAC • System Architecture
-
----
-
-### 🧠 [Brain Quest Kids](https://github.com/Sahil-Dora59/brain-quest-kids)
-Interactive educational game designed to make learning more engaging through gameplay and interactive experiences.
-
-**Stack:** Web Technologies • Game Logic • Interactive UI  
-**Focus:** Product Development • Educational Technology • User Experience
-
-> 🚧 Active Development
 
 ---
 
